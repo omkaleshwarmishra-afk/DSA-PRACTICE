@@ -1,4 +1,4 @@
-import java.util.*;
+package Stack;
 
 
 public class Main1 {

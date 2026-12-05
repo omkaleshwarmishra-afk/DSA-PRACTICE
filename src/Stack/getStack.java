@@ -1,7 +1,6 @@
-import java.util.ArrayDeque;
-import java.util.Deque;
+package Stack;
 
-public class Main {
+public class getStack {
 
     static class MyStack{
         // private data member
