@@ -7,7 +7,7 @@ import java.util.Scanner;
 public class BinaryTree {
 
     static class TreeNode{
-        int data;
+         int data;
          TreeNode left;
          TreeNode right;
 
@@ -33,7 +33,7 @@ public class BinaryTree {
         root.left = createTree(sc);
 
         System.out.println("Going to right " +root.data);
-        root.right =   createTree(sc);
+        root.right =  createTree(sc);
 
         return  root;
     }
@@ -42,8 +42,6 @@ public class BinaryTree {
         if(root == null){
             return;
         }
-
-
         Queue<TreeNode> q  = new LinkedList<>();
         q.offer(root);
 
@@ -51,19 +49,14 @@ public class BinaryTree {
             TreeNode front = q.poll();
             System.out.println(front.data +", ");
 
-
             if(front.left != null){
                 q.offer(front.left);
             }
             if(front.right != null){
                 q.offer(front.right);
             }
-
-
         }
-
     }
-
 
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
@@ -71,7 +64,5 @@ public class BinaryTree {
         System.out.println("Level Order traversal: ");
         levelOrderTraversal(root);
         sc.close();
-
     }
-
 }
